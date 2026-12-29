@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة soundsource للغة APL
 
 مكتبة soundsource للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `soundsource`.
